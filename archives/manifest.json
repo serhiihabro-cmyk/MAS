@@ -1,0 +1,327 @@
+[
+  {
+    "archive": "evolutionary-mas-contact-dose.zip",
+    "sha256": "83a58d2458cf7daa7ebc50ac2556c2fe6bd41c79f767f262c816ded6f6484ab8",
+    "bytes": 2323569,
+    "parts": [
+      {
+        "file": "evolutionary-mas-contact-dose.zip",
+        "sha256": "83a58d2458cf7daa7ebc50ac2556c2fe6bd41c79f767f262c816ded6f6484ab8",
+        "bytes": 2323569
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp02-main-raw-1.zip",
+    "sha256": "4d7f3f4aeeeea873475368621dea9bc99068fda11518df8f42b08a0186d23d7f",
+    "bytes": 14033280,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp02-main-raw-1.zip.part01",
+        "sha256": "77845debf0b2729b2c78cdc9c3ef40ce12904fcbde6a0a5361e56f966a4bafb1",
+        "bytes": 7500000
+      },
+      {
+        "file": "evolutionary-mas-exp02-main-raw-1.zip.part02",
+        "sha256": "6b8b9fff9422b5f22e5e7887b1bb670fbf1fbdc4f401986021379ed6611f4cbf",
+        "bytes": 6533280
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp02-main-raw-2.zip",
+    "sha256": "f9f3bb659253420092dcbacffc5562758f45d951df07fce9f4d55a6bc96d5c30",
+    "bytes": 13976358,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp02-main-raw-2.zip.part01",
+        "sha256": "c85fbd49727e8105aefc48fa315e3dbb0b25abea874e0cbb0396973b8f57d18a",
+        "bytes": 7500000
+      },
+      {
+        "file": "evolutionary-mas-exp02-main-raw-2.zip.part02",
+        "sha256": "e8d149d95261ddd9889e5cbf368b6400a9f7dd1fff09e0dcd94da622879f03a0",
+        "bytes": 6476358
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp02-main-raw-3.zip",
+    "sha256": "3127de1acf83ed4349a97235e2b7e71d79dec5e7ba407a9a33d4099fa6109ff4",
+    "bytes": 14000685,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp02-main-raw-3.zip.part01",
+        "sha256": "ba121ccb7f09679b6badc6f97ce4cd74496ee20cb337da773a90de0e5e272e80",
+        "bytes": 7500000
+      },
+      {
+        "file": "evolutionary-mas-exp02-main-raw-3.zip.part02",
+        "sha256": "363a550c410af355efd53946f7649c468282762df7596507bd2c97c12c5103d4",
+        "bytes": 6500685
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp02-main-raw-4.zip",
+    "sha256": "368cf6b0a84b6cd2420137bfc0b4dca7810e29342602d1931b278beaba37308a",
+    "bytes": 13993901,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp02-main-raw-4.zip.part01",
+        "sha256": "c7f0911bbaa5ed20f5faaa26478d4e38acaed1758ef4e42c464cd770f652a536",
+        "bytes": 7500000
+      },
+      {
+        "file": "evolutionary-mas-exp02-main-raw-4.zip.part02",
+        "sha256": "57d554055316aa8692d4387cb90376c404baaf345673d79d02e98b94775fce09",
+        "bytes": 6493901
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp02-main-raw-5.zip",
+    "sha256": "08e17ceea3dbc2d025287fbf12352391ca4cd140b8840da3afd598d010181f8f",
+    "bytes": 14006918,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp02-main-raw-5.zip.part01",
+        "sha256": "dc5ce784008a2bbd0e664a7836fd6250a90f7a9a448bcc65860a40e906883c9e",
+        "bytes": 7500000
+      },
+      {
+        "file": "evolutionary-mas-exp02-main-raw-5.zip.part02",
+        "sha256": "4e8d7e02abc88895b50807f680451711ec1cdead296b0e9719fa8a7e716050af",
+        "bytes": 6506918
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp02-main.zip",
+    "sha256": "fa1f7013c1fcd04ae5d15643ebf2ee20e3904b962b00d3d8412f62b232758667",
+    "bytes": 2604274,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp02-main.zip",
+        "sha256": "fa1f7013c1fcd04ae5d15643ebf2ee20e3904b962b00d3d8412f62b232758667",
+        "bytes": 2604274
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp02-obstacles.zip",
+    "sha256": "cd822b81af455c0206a14b8aaddc5478593f5b524ffe1555dc0d4dd372e14af9",
+    "bytes": 809093,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp02-obstacles.zip",
+        "sha256": "cd822b81af455c0206a14b8aaddc5478593f5b524ffe1555dc0d4dd372e14af9",
+        "bytes": 809093
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp02-sizing-raw-1.zip",
+    "sha256": "b72ca7b6d03a36f9ab5dc7f176f91b58298efcf6656b520f2b295f761d402750",
+    "bytes": 7002731,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp02-sizing-raw-1.zip",
+        "sha256": "b72ca7b6d03a36f9ab5dc7f176f91b58298efcf6656b520f2b295f761d402750",
+        "bytes": 7002731
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp02-sizing-raw-2.zip",
+    "sha256": "f867da3151e56484bdc9203836a5843f25a269ebe2b8ab05ca35288951d794f0",
+    "bytes": 6997487,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp02-sizing-raw-2.zip",
+        "sha256": "f867da3151e56484bdc9203836a5843f25a269ebe2b8ab05ca35288951d794f0",
+        "bytes": 6997487
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp02-sizing.zip",
+    "sha256": "e6e9e06af53673642ae26eb8cb5c3a3d5f5e927acfde589ad758ecdcc42b8dea",
+    "bytes": 566553,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp02-sizing.zip",
+        "sha256": "e6e9e06af53673642ae26eb8cb5c3a3d5f5e927acfde589ad758ecdcc42b8dea",
+        "bytes": 566553
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp02-stock-sensitivity.zip",
+    "sha256": "47cc6ce76129d2a866c66db2df3f81a9432e6439d413be2a15f38db60591d592",
+    "bytes": 841937,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp02-stock-sensitivity.zip",
+        "sha256": "47cc6ce76129d2a866c66db2df3f81a9432e6439d413be2a15f38db60591d592",
+        "bytes": 841937
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp02-strategy-shuffle.zip",
+    "sha256": "0b272363d58e7ca54c6d3fa9a756ac1a7eb6b9668b66ae5c2957dba35d07e35f",
+    "bytes": 708390,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp02-strategy-shuffle.zip",
+        "sha256": "0b272363d58e7ca54c6d3fa9a756ac1a7eb6b9668b66ae5c2957dba35d07e35f",
+        "bytes": 708390
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp02-technical-pilot.zip",
+    "sha256": "0d52b629182275c3221d225fb6d97cc1688ace20f09f829f7a206316697365b8",
+    "bytes": 1598498,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp02-technical-pilot.zip",
+        "sha256": "0d52b629182275c3221d225fb6d97cc1688ace20f09f829f7a206316697365b8",
+        "bytes": 1598498
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp03.zip",
+    "sha256": "6451cbbe44813478e79de50ce70a562dcdedaa04c92e430e7ff9546f182a943f",
+    "bytes": 841520,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp03.zip",
+        "sha256": "6451cbbe44813478e79de50ce70a562dcdedaa04c92e430e7ff9546f182a943f",
+        "bytes": 841520
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp04.zip",
+    "sha256": "c0a99b44df1763afffecdb0bfb36814b1b8dc497222116b5bde1e8d4756c925f",
+    "bytes": 701669,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp04.zip",
+        "sha256": "c0a99b44df1763afffecdb0bfb36814b1b8dc497222116b5bde1e8d4756c925f",
+        "bytes": 701669
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp05.zip",
+    "sha256": "6057b1c3796160089875cee5594b730b5e21e9108849d833a7cca517b217d4ef",
+    "bytes": 765476,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp05.zip",
+        "sha256": "6057b1c3796160089875cee5594b730b5e21e9108849d833a7cca517b217d4ef",
+        "bytes": 765476
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp06.zip",
+    "sha256": "6121405e38d98f31b48d61bae25b8bc31d106bf565f76264d5be15d74b917cb7",
+    "bytes": 729010,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp06.zip",
+        "sha256": "6121405e38d98f31b48d61bae25b8bc31d106bf565f76264d5be15d74b917cb7",
+        "bytes": 729010
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp07.zip",
+    "sha256": "53e1dc2682a4142cf1ec9b0e0fddd434ca060b46002884fedc9f23aed475f059",
+    "bytes": 418431,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp07.zip",
+        "sha256": "53e1dc2682a4142cf1ec9b0e0fddd434ca060b46002884fedc9f23aed475f059",
+        "bytes": 418431
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp08.zip",
+    "sha256": "8ca2fa595c899ccb8bddce7659a78c4d19d3b32411b03ac3c9b9f6c0d2d8a3f7",
+    "bytes": 940986,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp08.zip",
+        "sha256": "8ca2fa595c899ccb8bddce7659a78c4d19d3b32411b03ac3c9b9f6c0d2d8a3f7",
+        "bytes": 940986
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-exp09.zip",
+    "sha256": "1fb19c39a04aae7aabf9c6c82f4ce1e4fc4e9d7291b5c8d21aff3e063c63c6a4",
+    "bytes": 403541,
+    "parts": [
+      {
+        "file": "evolutionary-mas-exp09.zip",
+        "sha256": "1fb19c39a04aae7aabf9c6c82f4ce1e4fc4e9d7291b5c8d21aff3e063c63c6a4",
+        "bytes": 403541
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-mvp-v0.1.0.zip",
+    "sha256": "c659e6dd363ec78fa5e34161a6c77b8e904ee76914091d4cfdc213685c08898d",
+    "bytes": 33944,
+    "parts": [
+      {
+        "file": "evolutionary-mas-mvp-v0.1.0.zip",
+        "sha256": "c659e6dd363ec78fa5e34161a6c77b8e904ee76914091d4cfdc213685c08898d",
+        "bytes": 33944
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-penalty-split.zip",
+    "sha256": "ae298cff5c3f1b8e5d5dae4e3cfca047ff8c11db0624816ceb546dbfa955c731",
+    "bytes": 2803582,
+    "parts": [
+      {
+        "file": "evolutionary-mas-penalty-split.zip",
+        "sha256": "ae298cff5c3f1b8e5d5dae4e3cfca047ff8c11db0624816ceb546dbfa955c731",
+        "bytes": 2803582
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-pilot-exp01.zip",
+    "sha256": "42e2e97e10161c9c6349fcb5398036a290c268618154d194278e661c9b5aaa24",
+    "bytes": 2944253,
+    "parts": [
+      {
+        "file": "evolutionary-mas-pilot-exp01.zip",
+        "sha256": "42e2e97e10161c9c6349fcb5398036a290c268618154d194278e661c9b5aaa24",
+        "bytes": 2944253
+      }
+    ]
+  },
+  {
+    "archive": "evolutionary-mas-v0.2.0-fitness-pilot.zip",
+    "sha256": "1bb655555e1cfcf48aba8bc0ce6cfb82c190c6795560513348c57e93aa5b3868",
+    "bytes": 1080736,
+    "parts": [
+      {
+        "file": "evolutionary-mas-v0.2.0-fitness-pilot.zip",
+        "sha256": "1bb655555e1cfcf48aba8bc0ce6cfb82c190c6795560513348c57e93aa5b3868",
+        "bytes": 1080736
+      }
+    ]
+  }
+]

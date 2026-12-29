@@ -1,0 +1,14 @@
+{
+  "phase": "EXP-02 technical rehearsal, not confirmatory",
+  "blocks": [55001,55013,55021,55033,55049,55061],
+  "modes": {"A":"fixed both","B":"strategy only","C":"morphology only","D":"joint"},
+  "agents": 100, "width": 200, "height": 200, "resources": 500, "steps": 2000, "dt": 0.1,
+  "generations": 8, "train": 2, "test": 3,
+  "beta_energy": 0, "beta_contact": 0,
+  "primary_endpoint_for_main": "Held-out final Q in resources/s; block contrast D-C-B+A over cell means",
+  "rehearsal_diagnostics": ["initial and change-in-interaction","energy minimum, depletion, active exposure","gene boundary occupancy","contact entries and close pair-step fraction","resource ceiling"],
+  "main_precision_target_provisional": 0.05,
+  "precision_reason": "10 of 500 resources per 200 s (2 percentage points of supply); engineering target, not an established practical-effect threshold",
+  "main_sizing_rule": "Obtain separate full-budget pilot spread before fixing N for 100 transitions. Use t interval planned half-width 0.05 with cautious SD inflation; retain 30 as provisional planning floor. Do not use rehearsal effect size to set sample size.",
+  "main_block_namespace_reserved": [60000,69999]
+}

@@ -1,0 +1,86 @@
+{
+  "blocks": 30,
+  "episodes": 24720,
+  "unique_worlds": 6090,
+  "mean_d": -0.012222222222222209,
+  "sd_d": 0.08877123439602569,
+  "ci95": [
+    -0.04536994591328992,
+    0.020925501468845496
+  ],
+  "ci95_halfwidth": 0.03314772369106771,
+  "t": -0.754116675238182,
+  "df": 29,
+  "p_two_sided": 0.45685921762828713,
+  "mean_initial_d": 0.0013333333333333196,
+  "mean_change_d": -0.013555555555555527,
+  "contrast_block_range": [
+    -0.2100000000000002,
+    0.2583333333333335
+  ],
+  "leave_one_block_out_range": [
+    -0.021551724137931026,
+    -0.005402298850574692
+  ],
+  "average_morphology_main_effect": 0.21144444444444443,
+  "average_strategy_main_effect": 0.1531111111111113,
+  "final_q": {
+    "A": 1.9512777777777777,
+    "B": 2.1105,
+    "C": 2.168833333333333,
+    "D": 2.3158333333333334
+  },
+  "remaining_min": {
+    "A": 59.31873093364621,
+    "B": 54.53114440734549,
+    "C": 46.563147159448135,
+    "D": 42.30076520636795
+  },
+  "depleted": {
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "D": 0
+  },
+  "final_mean_energy_spent": {
+    "A": 36.82925684087871,
+    "B": 37.34689570706534,
+    "C": 43.221183563610246,
+    "D": 44.849930161276156
+  },
+  "final_mean_contact_entries": {
+    "A": 191.0,
+    "B": 277.31111111111113,
+    "C": 245.5,
+    "D": 359.74444444444447
+  },
+  "final_resource_headroom": {
+    "A": {
+      "mean_resource_fraction": 0.7805111111111112,
+      "max_resource_fraction": 0.86,
+      "episodes_ge_95_percent": 0,
+      "episode_count": 90
+    },
+    "B": {
+      "mean_resource_fraction": 0.8442,
+      "max_resource_fraction": 0.924,
+      "episodes_ge_95_percent": 0,
+      "episode_count": 90
+    },
+    "C": {
+      "mean_resource_fraction": 0.8675333333333334,
+      "max_resource_fraction": 0.93,
+      "episodes_ge_95_percent": 0,
+      "episode_count": 90
+    },
+    "D": {
+      "mean_resource_fraction": 0.9263333333333333,
+      "max_resource_fraction": 0.982,
+      "episodes_ge_95_percent": 21,
+      "episode_count": 90
+    }
+  },
+  "final_exact_bound_active": 130,
+  "final_near_bound_active": 3245,
+  "final_active_gene_values": 60000
+}

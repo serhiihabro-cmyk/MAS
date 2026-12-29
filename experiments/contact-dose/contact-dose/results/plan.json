@@ -1,0 +1,39 @@
+{
+  "mode": "D",
+  "beta_energy": 0,
+  "doses": [
+    0.0,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "screen_blocks": [
+    53003,
+    53009,
+    53017,
+    53047
+  ],
+  "confirm_blocks": [
+    54001,
+    54013,
+    54037,
+    54049,
+    54059,
+    54083
+  ],
+  "guardrail": "Q >= 95% of control and (contact events <= 90% of control or energy <= 95% of control), separately in screen and confirm.",
+  "candidate_rule": "Only the smallest eligible nonzero dose goes to confirmation with the control; no fallback.",
+  "exe_sha256": "73419a3ed18bf84706c6eac5fc7410a0f9be407f799d50bc6dd9a16702542e9d",
+  "previous_plan_sha256": "52c6e5feed32bbd3a366d600a136e4a766a7fd19bd0e87ccc56897b6c56f85e4",
+  "budget": {
+    "generations": 6,
+    "train": 2,
+    "test": 3,
+    "agents": 100,
+    "steps": 2000,
+    "resources": 500,
+    "width": 200,
+    "height": 200,
+    "dt": 0.1
+  }
+}

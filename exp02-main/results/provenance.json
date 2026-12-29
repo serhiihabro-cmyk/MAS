@@ -1,0 +1,8 @@
+{
+  "binary_sha256": "e2959507762ded40b79f7a4966257cdd9a96f2dac4502e21d4d613faa297eb29",
+  "original_binary_sha256": "97d17810e92d0285522593585b2682947ce95ae81169b7a12476a896ddaeaf4a",
+  "checkpoint_chunks": 5,
+  "jobs": 8,
+  "wall_seconds": 9784.98246917,
+  "timing_scope": "last launch only, no estimate if resuming"
+}

@@ -1,0 +1,60 @@
+{
+  "acceptance": {
+    "collect_max": 0.85,
+    "collect_min": 0.4,
+    "isolation_max": 0.4,
+    "isolation_min": 0.1,
+    "selection_rule": "closest to 200\u00d7200 and 500 resources, no ranking by Q or ablation direction"
+  },
+  "base_sha256": "31830f875ebde555b2bf23d8f5b2182010400484b8f4a25841913037b8d6aea3",
+  "baseline": {
+    "agents": 100,
+    "body_radius": 0.5,
+    "clustered": false,
+    "dt": 0.1,
+    "energy": 100,
+    "fov": 180,
+    "height": 200,
+    "interval": 10,
+    "obstacle_demo": false,
+    "resources": 500,
+    "seed": 42,
+    "sensor_radius": 20,
+    "social_off": false,
+    "steps": 2000,
+    "width": 200
+  },
+  "confirmation_seeds": [
+    42001,
+    42013,
+    42017,
+    42019,
+    42023,
+    42043
+  ],
+  "exe_sha256": "5813ab3267798c764d3e7a008d0035b8daabc806be1c0efd4db4c928fb0d21d6",
+  "fixed_denominator": true,
+  "screening_seeds": [
+    41001,
+    41003,
+    41007,
+    41009,
+    41011,
+    41017
+  ],
+  "sides": [
+    160,
+    200,
+    240
+  ],
+  "social_scales": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "supplies": [
+    300,
+    500,
+    700
+  ]
+}

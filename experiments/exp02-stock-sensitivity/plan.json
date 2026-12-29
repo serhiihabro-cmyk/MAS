@@ -1,0 +1,12 @@
+{
+  "phase": "Separate sensitivity: changed test environment, frozen EXP-02 populations",
+  "blocks": [60001,60002,60003,60004,60005,60006,60007,60008,60009,60010,60011,60012,60013,60014,60015,60016,60017,60018,60019,60020,60021,60022,60023,60024,60025,60026,60027,60028,60029,60030],
+  "generation": 100,
+  "world_seeds": "SplitMix64 derive(block+11000, role=5, replicate=0..2)",
+  "pairing": "same 500 resource positions, same agent start and controller noise, plus 200 resource positions, globally uniform per world without obstacles",
+  "sizes": [500,700],
+  "endpoint": "within-block [D-C-B+A]_700 - [D-C-B+A]_500, after averaging Q over the 3 paired fresh worlds",
+  "inference": "paired t 95% interval over 30 blocks (df=29); report contrast in each stock as descriptive",
+  "expected_episodes": 720,
+  "fixed": "100 agents, 200x200, 2000x0.1 s, no obstacles, frozen populations without evolution"
+}

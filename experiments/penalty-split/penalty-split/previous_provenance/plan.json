@@ -1,0 +1,30 @@
+{
+  "blocks": [
+    51001,
+    51007,
+    51013,
+    51031
+  ],
+  "weights": {
+    "resource_only": [
+      0.0,
+      0.0
+    ],
+    "moderate": [
+      0.25,
+      0.1
+    ],
+    "strong": [
+      0.75,
+      0.3
+    ]
+  },
+  "budget": {
+    "generations": 6,
+    "train": 2,
+    "test": 3
+  },
+  "mode": "D",
+  "rule": "Prefer moderate, then strong, if Q ratio >= .95 and contacts <= .90 or energy <= .95 vs resource_only; otherwise do not freeze.",
+  "executable_sha256": "73419a3ed18bf84706c6eac5fc7410a0f9be407f799d50bc6dd9a16702542e9d"
+}

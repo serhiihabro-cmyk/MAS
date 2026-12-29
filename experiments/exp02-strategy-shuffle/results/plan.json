@@ -1,0 +1,12 @@
+{
+ "phase":"Separate mechanistic test: mode D strategy-vector shuffle",
+ "blocks":"60001–60030 frozen mode D final generation 100",
+ "test_worlds":"three fresh worlds per block: derive(block+12000,5,j)",
+ "shuffle_seeds":"derive(block+12000,6,k), Python random.Random(seed).shuffle",
+ "permutations":10,
+ "perm_action":"Shuffle the full six-gene strategy vectors as units, uniform permutations including possible fixed points. Preserve each agent index's morphology, all vector marginals and within-strategy associations.",
+ "reuse":"same ten draws across the block's three common worlds; same genotype-index start-position map, same resource positions and noise in intact and shuffled cases at each world seed.",
+ "config":"500 resources, 200x200, 100 agents, 2000 steps x .1 sec, no internal obstacles, no evolution.",
+ "endpoint":"Q intact minus mean Q shuffled, average the worlds and shuffles inside block; two-sided paired block t-test df29 with 95% interval, 30 independent units.",
+ "expected_episodes":990
+}

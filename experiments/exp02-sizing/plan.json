@@ -1,0 +1,45 @@
+{
+  "phase": "EXP-02 full-budget sizing pilot, separate from confirmatory",
+  "blocks": [
+    56003,
+    56011,
+    56023,
+    56039,
+    56051,
+    56077
+  ],
+  "modes": {
+    "A": "fixed both",
+    "B": "strategy only",
+    "C": "morphology only",
+    "D": "joint"
+  },
+  "agents": 100,
+  "width": 200,
+  "height": 200,
+  "resources": 500,
+  "steps": 2000,
+  "dt": 0.1,
+  "generations": 100,
+  "train": 2,
+  "test": 3,
+  "beta_energy": 0,
+  "beta_contact": 0,
+  "primary_endpoint_for_main": "Held-out final Q in resources/s; block contrast D-C-B+A over cell means",
+  "rehearsal_diagnostics": [
+    "initial and change-in-interaction",
+    "energy minimum, depletion, active exposure",
+    "gene boundary occupancy",
+    "contact entries and close pair-step fraction",
+    "resource ceiling"
+  ],
+  "main_precision_target_provisional": 0.05,
+  "precision_reason": "10 of 500 resources per 200 s (2 percentage points of supply); engineering target, not an established practical-effect threshold",
+  "main_sizing_rule": "Select max(30, ceil((2.05 × s_upper / 0.05)^2)); s_upper is the one-sided 90% normal-model upper bound on SD of final block contrasts. 2.05 is conservative for B >= 30. Do not select N by observed mean, p-value, or sign. This planning rule does not ensure attained CI width.",
+  "main_block_namespace_reserved": [
+    60000,
+    69999
+  ],
+  "binary_sha256": "97d17810e92d0285522593585b2682947ce95ae81169b7a12476a896ddaeaf4a",
+  "expected_episodes": 4944
+}

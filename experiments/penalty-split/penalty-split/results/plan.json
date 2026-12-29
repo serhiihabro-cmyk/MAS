@@ -1,0 +1,43 @@
+{
+  "discovery_blocks": [
+    51001,
+    51007,
+    51013,
+    51031
+  ],
+  "confirmation_blocks": [
+    52009,
+    52021,
+    52027,
+    52051
+  ],
+  "mode": "D",
+  "weights": {
+    "00": [
+      0.0,
+      0.0
+    ],
+    "E0": [
+      0.25,
+      0.0
+    ],
+    "0C": [
+      0.0,
+      0.1
+    ],
+    "EC": [
+      0.25,
+      0.1
+    ]
+  },
+  "evolutionary_budget": {
+    "generations": 6,
+    "train": 2,
+    "test": 3
+  },
+  "rule": "Q >= 95% control and (contacts <= 90% control or energy <= 95% control), in both stages",
+  "reference": "both stages",
+  "executable_sha256": "73419a3ed18bf84706c6eac5fc7410a0f9be407f799d50bc6dd9a16702542e9d",
+  "prior_plan_sha256": "b50b02e448ca36419da654a36a71437557bbf251af862e2547a1758b3778f8aa",
+  "prior_manifest_sha256": "4165d3b66fee846a54179d381f08830e5830cc742f7fb86a141ffcab5e453c09"
+}

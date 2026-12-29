@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "agents": 60,
+  "resources": 300,
+  "steps": 1200,
+  "interval": 10,
+  "width": 150,
+  "height": 150,
+  "dt": 0.1,
+  "clustered": true,
+  "obstacle_demo": true
+}
+
